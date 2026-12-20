@@ -1,1 +1,1 @@
-<img src="https://user40188.na.imgto.link/public/20261220/457b9bcc3080c462006b7ea5-1000002082.avif" alt="1000002082.avif" />
+<img src="https://user40188.na.imgto.link/public/20261220/e96c9a1fa9476bace6d6da93-1000002086.avif" alt="1000002086.avif" />
